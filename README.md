@@ -1,5 +1,6 @@
 # Quantization-Aware 1024-Point Radix-2² SDF FFT Optimization
 This repository contains the complete implementation of a quantization-aware 1024-point radix-2² Single-Path Delay Feedback (SDF) FFT architecture optimized using multi-objective evolutionary optimization.
+**Accepted at IEEE Asia Pacific Conference on Circuits and Systems (APCCAS), 2026.**
 
 The work combines:
 * Stage-wise wordlength optimization
